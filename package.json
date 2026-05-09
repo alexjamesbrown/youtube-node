@@ -9,7 +9,7 @@
     "api"
   ],
   "dependencies": {
-    "request": "2.53.0",
+    "request": "2.88.2",
     "prompt": "0.2.14",
     "colors": "1.0.3"
   },
